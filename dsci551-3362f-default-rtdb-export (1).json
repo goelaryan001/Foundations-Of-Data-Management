@@ -1,0 +1,32 @@
+{
+  "temp": 65,
+  "today": "wednesday",
+  "users": {
+    "100": {
+      "age": 20,
+      "name": "Bob",
+      "scores": {
+        "q1": 10,
+        "q2": 8,
+        "q3": 9
+      }
+    },
+    "200": {
+      "age": 30,
+      "name": "Bill"
+    },
+    "300": {
+      "age": 40,
+      "name": "David"
+    },
+    "User500": {
+      "age": 29,
+      "name": "Mary Smith"
+    },
+    "user400": {
+      "age": 28,
+      "name": "Mary"
+    }
+  },
+  "weather": "cloudy"
+}
